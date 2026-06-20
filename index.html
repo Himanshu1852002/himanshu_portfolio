@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Himanshu | Portfolio</title>
+  <link rel="stylesheet" href="./style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">&lt;Himanshu /&gt;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home"     class="nav-link">Home</a></li>
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+    </ul>
+    <div class="navbar-right">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <canvas id="particles"></canvas>
+    <div class="tech-bg" aria-hidden="true">
+      <span style="--x:8%;  --y:15%; --s:2.2rem; --d:7s;  --delay:0s">  <i class="fab fa-html5"    style="color:#e34f26"></i></span>
+      <span style="--x:18%; --y:72%; --s:1.8rem; --d:9s;  --delay:-2s"> <i class="fab fa-css3-alt"  style="color:#1572b6"></i></span>
+      <span style="--x:28%; --y:30%; --s:2rem;   --d:11s; --delay:-4s"> <i class="fab fa-js"        style="color:#f7df1e"></i></span>
+      <span style="--x:38%; --y:80%; --s:1.6rem; --d:8s;  --delay:-1s"> <i class="fab fa-react"     style="color:#61dafb"></i></span>
+      <span style="--x:50%; --y:20%; --s:2.4rem; --d:13s; --delay:-6s"> <i class="fab fa-node-js"   style="color:#68a063"></i></span>
+      <span style="--x:60%; --y:65%; --s:1.9rem; --d:10s; --delay:-3s"> <i class="fab fa-python"    style="color:#3776ab"></i></span>
+      <span style="--x:70%; --y:40%; --s:2rem;   --d:12s; --delay:-5s"> <i class="fab fa-java"      style="color:#f89820"></i></span>
+      <span style="--x:80%; --y:78%; --s:1.7rem; --d:9s;  --delay:-2s"> <i class="fab fa-git-alt"   style="color:#f05032"></i></span>
+      <span style="--x:88%; --y:25%; --s:2.1rem; --d:14s; --delay:-7s"> <i class="fab fa-github"    style="color:#ccc"></i></span>
+      <span style="--x:5%;  --y:55%; --s:1.5rem; --d:8s;  --delay:-3s"> <i class="fas fa-database"  style="color:#4db33d"></i></span>
+      <span style="--x:45%; --y:50%; --s:1.6rem; --d:11s; --delay:-5s"> <i class="fab fa-bootstrap" style="color:#7952b3"></i></span>
+      <span style="--x:92%; --y:60%; --s:1.8rem; --d:10s; --delay:-4s"> <i class="fas fa-wind"      style="color:#38bdf8"></i></span>
+    </div>
+
+    <div class="hero-content">
+      <!-- Left: Text -->
+      <div class="hero-text reveal">
+        <div class="hero-badge"><span class="dot"></span> Available for work</div>
+        <p class="greeting">Hello, I'm</p>
+        <h1>Himanshu<span class="name-line"></span></h1>
+        <h2 class="typed-text">I'm a <span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="hero-desc">Passionate Full Stack Developer who loves building clean, responsive and user-friendly web experiences with modern technologies.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn"><i class="fas fa-rocket"></i> View Projects</a>
+          <a href="#contact"  class="btn btn-outline"><i class="fas fa-paper-plane"></i> Hire Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Himanshu1852002" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/himanshu-vishwakarma18" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="hero-img-side reveal">
+        <div class="hero-img-ring">
+          <img src="./assets/ChatGPT_Image_Apr_2__2026__07_26_17_PM-removebg-preview.png" alt="Himanshu"/>
+        </div>
+        <div class="hero-float-badge">
+          <i class="fas fa-code"></i>
+          <span>Full Stack Dev<small>Open to work</small></span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="section-header reveal">
+      <p class="section-sub">Get to know me</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+    </div>
+    <div class="about-content">
+      <div class="about-img-side reveal">
+        <div class="about-img-box">
+          <img src="./assets/ChatGPT_Image_Apr_2__2026__07_26_17_PM-removebg-preview.png" alt="Himanshu"/>
+          <div class="exp-badge"><span>1.5+</span><p>Years Exp.</p></div>
+        </div>
+      </div>
+      <div class="about-text-side reveal">
+        <h3>Full Stack Web Developer</h3>
+        <p>Hi! I'm <strong>Himanshu</strong>, a passionate Full Stack Web Developer with hands-on experience in building modern, responsive web applications. I love turning ideas into reality through clean code and creative design.</p>
+        <p>I work with technologies like <strong>React, Node.js, Express, MongoDB</strong> and have a solid foundation in <strong>Java, SQL, HTML, CSS</strong> and more. I'm always eager to learn and grow.</p>
+        <div class="about-stats">
+          <div class="stat"><h4>1.5+</h4><p>Years Exp.</p></div>
+          <div class="stat"><h4>3+</h4><p>Projects</p></div>
+          <div class="stat"><h4>10+</h4><p>Technologies</p></div>
+        </div>
+        <a href="./assets/Himanshu_Vishwakarma_Resume.pdf" class="btn" target="_blank" rel="noopener noreferrer"><i class="fas fa-download"></i> Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills section" id="skills">
+    <div class="section-header reveal">
+      <p class="section-sub">What I know</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+    </div>
+    <div class="skills-tabs reveal">
+      <button class="tab-btn active" data-tab="languages">Languages</button>
+      <button class="tab-btn" data-tab="frameworks">Frameworks</button>
+      <button class="tab-btn" data-tab="tools">Tools</button>
+    </div>
+
+    <div class="tab-content active" id="languages">
+      <div class="skills-grid">
+        <div class="skill-card reveal" style="--c:#e34f26">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="90"/></svg><div class="skill-circle-inner"><i class="fab fa-html5"></i><span>90%</span></div></div>
+          <div class="skill-label">HTML5</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#1572b6">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="85"/></svg><div class="skill-circle-inner"><i class="fab fa-css3-alt"></i><span>85%</span></div></div>
+          <div class="skill-label">CSS3</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#f7df1e">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="80"/></svg><div class="skill-circle-inner"><i class="fab fa-js"></i><span>80%</span></div></div>
+          <div class="skill-label">JavaScript</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#f89820">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="75"/></svg><div class="skill-circle-inner"><i class="fab fa-java"></i><span>75%</span></div></div>
+          <div class="skill-label">Java</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#336791">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="70"/></svg><div class="skill-circle-inner"><i class="fas fa-database"></i><span>70%</span></div></div>
+          <div class="skill-label">SQL</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#3776ab">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="50"/></svg><div class="skill-circle-inner"><i class="fab fa-python"></i><span>50%</span></div></div>
+          <div class="skill-label">Python</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="frameworks">
+      <div class="skills-grid">
+        <div class="skill-card reveal" style="--c:#61dafb">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="80"/></svg><div class="skill-circle-inner"><i class="fab fa-react"></i><span>80%</span></div></div>
+          <div class="skill-label">React.js</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#68a063">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="75"/></svg><div class="skill-circle-inner"><i class="fab fa-node-js"></i><span>75%</span></div></div>
+          <div class="skill-label">Node.js</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#aaaaaa">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="72"/></svg><div class="skill-circle-inner"><i class="fas fa-server"></i><span>72%</span></div></div>
+          <div class="skill-label">Express.js</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#4db33d">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="70"/></svg><div class="skill-circle-inner"><i class="fas fa-leaf"></i><span>70%</span></div></div>
+          <div class="skill-label">MongoDB</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#7952b3">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="85"/></svg><div class="skill-circle-inner"><i class="fab fa-bootstrap"></i><span>85%</span></div></div>
+          <div class="skill-label">Bootstrap</div>
+        </div>
+        <div class="skill-card reveal" style="--c:#38bdf8">
+          <div class="skill-circle"><svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="40"/><circle class="progress" cx="50" cy="50" r="40" data-pct="78"/></svg><div class="skill-circle-inner"><i class="fas fa-wind"></i><span>78%</span></div></div>
+          <div class="skill-label">Tailwind CSS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tools">
+      <div class="tools-grid">
+        <div class="tool-card reveal"><i class="fab fa-git-alt" style="color:#f05032"></i><span>Git</span></div>
+        <div class="tool-card reveal"><i class="fab fa-github" style="color:#ccc"></i><span>GitHub</span></div>
+        <div class="tool-card reveal"><i class="fas fa-code" style="color:#007acc"></i><span>VS Code</span></div>
+        <div class="tool-card reveal"><i class="fab fa-figma" style="color:#a259ff"></i><span>Canva</span></div>
+        <div class="tool-card reveal"><i class="fas fa-terminal" style="color:#4ade80"></i><span>Terminal</span></div>
+        <div class="tool-card reveal"><i class="fas fa-cube" style="color:#ff6c37"></i><span>Postman</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects section" id="projects">
+    <div class="section-header reveal">
+      <p class="section-sub">What I've built</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/Himanshu1852002/Green_Basket_Grocery_Project.git" target="_blank" rel="noopener noreferrer" title="Code"><i class="fab fa-github"></i></a>
+            <a href="https://green-basket-grocery.vercel.app" target="_blank" rel="noopener noreferrer" title="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>E-Commerce App</h3>
+        <p>Full-stack e-commerce platform with cart, authentication and payment integration.</p>
+        <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-tasks"></i></div>
+          <div class="project-links">
+            <a href="https://github.com/Himanshu1852002/coffee_static_website.git" title="Code"><i class="fab fa-github"></i></a>
+            <a href=" https://himanshu1852002.github.io/coffee_static_website/" title="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>Coffee Shop Website</h3>
+        <p>Productivity app to manage daily tasks with drag-and-drop and local storage support.</p>
+        <div class="project-tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-icon"><i class="fas fa-cloud-sun"></i></div>
+          <div class="project-links">
+            <a href="#" title="Code"><i class="fab fa-github"></i></a>
+            <a href="#" title="Live"><i class="fas fa-external-link-alt"></i></a>
+          </div>
+        </div>
+        <h3>Weather App</h3>
+        <p>Real-time weather app using OpenWeather API with location detection and forecast.</p>
+        <div class="project-tags"><span>JavaScript</span><span>REST API</span><span>Bootstrap</span></div>
+      </div>
+
+    </div>
+    <div class="projects-footer reveal">
+      <a href="https://github.com/Himanshu1852002" target="_blank" rel="noopener noreferrer" class="btn btn-outline"><i class="fab fa-github"></i> View All on GitHub</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="section-header reveal">
+      <p class="section-sub">Get in touch</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <h3>Let's work together!</h3>
+        <p>I'm currently open to freelance projects and full-time opportunities. Feel free to reach out!</p>
+        <div class="info-item"><div class="info-icon"><i class="fas fa-envelope"></i></div><div><p class="info-label">Email</p><p>himanshu77jangid@email.com</p></div></div>
+        <div class="info-item"><div class="info-icon"><i class="fas fa-phone"></i></div><div><p class="info-label">Phone</p><p>+91 9589391454</p></div></div>
+        <div class="info-item"><div class="info-icon"><i class="fas fa-map-marker-alt"></i></div><div><p class="info-label">Location</p><p>India</p></div></div>
+        <div class="contact-socials">
+          <a href="https://github.com/Himanshu1852002" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/himanshu-vishwakarma18" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xbdpakjw" method="POST">
+        <div class="form-row">
+          <input type="text"  name="name"    placeholder="Your Name"  required />
+          <input type="email" name="email"   placeholder="Your Email" required />
+        </div>
+        <input type="text" name="subject" placeholder="Subject" />
+        <textarea rows="5"  name="message"  placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+        <p class="form-msg" id="form-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Designed &amp; Built by <span>Himanshu</span> &nbsp;|&nbsp; © 2025 All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
